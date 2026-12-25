@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+datasets/
+combined_data.csv
+*.pth
